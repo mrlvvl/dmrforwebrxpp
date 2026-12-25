@@ -1,0 +1,13 @@
+﻿# записи эфира, резервные копии и сборка в репозиторий не попадают
+*.cf32
+*.wav
+*.mp3
+*.tgz
+*.log
+*.pyc
+__pycache__/
+digiham-backup-*/
+mbelib-backup-*/
+pre-dmr-patch-*/
+Thumbs.db
+.DS_Store
